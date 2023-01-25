@@ -20,6 +20,6 @@
 
 [Using the Randomization Module](https://github.com/vubiostat/redcapAPI/wiki/Randomization-Module)
 
-[Generate a Report of Fields With Missing Values (a case study)](https://github.com/vubiostat/redcapAPI/wiki/Generate-a-Report-of-Fields-With-Missing-Values-(a-case-study))
+[Case Study: Report of Fields With Missing Values](https://github.com/vubiostat/redcapAPI/wiki/Generate-a-Report-of-Fields-With-Missing-Values-(a-case-study))
 
 [Acknowledgments](https://github.com/vubiostat/redcapAPI/wiki/Acknowledgements)
