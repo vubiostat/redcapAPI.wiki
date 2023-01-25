@@ -22,3 +22,9 @@ The available API actions are:
 The `redcapAPI` package operates through the Application Programming Interface (API) that a REDCap instance provides.
 
 REDCap is continually releasing new versions. If ones institutions version is far enough behind, all features may not be available.
+
+# Thanks
+
+A special thanks to Jeffrey Horner for creating this package.
+
+A special thanks to Benjamin Nutter for developing it out and maintaining for many years (and writing most of the Wiki pages and documentation).
